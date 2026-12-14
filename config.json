@@ -1,0 +1,20 @@
+{
+  "camera_index": 1,
+  "frame_width": 1280,
+  "frame_height": 720,
+  "antigravity_paths": [
+    "%LOCALAPPDATA%\\Programs\\antigravity\\Antigravity.exe",
+    "%LOCALAPPDATA%\\Programs\\Antigravity IDE\\Antigravity.exe"
+  ],
+  "trigger_number": 3,
+  "trigger_hold_seconds": 1.5,
+  "trigger_cooldown_seconds": 6.0,
+  "number_smoothing_frames": 5,
+  "cross_enter_ratio": 0.40,
+  "cross_exit_ratio": 0.62,
+  "cross_debounce_seconds": 0.45,
+  "sound_enabled": true,
+  "show_debug": false,
+  "dark_canvas": false,
+  "capture_dir": "captures"
+}

@@ -1,0 +1,12 @@
+# Python virtual environments & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Captured screenshots & local temp files
+captures/
+*.log
+.DS_Store
+Thumbs.db
